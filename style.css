@@ -3,6 +3,8 @@
     --primary-color-rgb: 233, 30, 99;
     --secondary-color: #ff4081;
     --background-color: #ffe5e5;
+    --ink-color: #8a1142;
+    --hand: 'Delius', 'Comic Sans MS', cursive;
 }
 
 * {
@@ -14,11 +16,16 @@
 body {
     width: 100%;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     background-color: var(--background-color);
-    overflow: hidden;
+    overflow-x: hidden;
+}
+.proposal {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
 }
 .container {
     display: flex;
@@ -27,7 +34,8 @@ body {
     align-items: center;
     gap: 20px;
     max-width: 500px;
-    margin: 20px;
+    margin: auto;
+    padding: 20px;
     position: relative;
 }
 .sticker {
@@ -76,4 +84,90 @@ p {
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
+}
+
+/* Lines of poetry on each proposal screen */
+.verse {
+    color: var(--ink-color);
+    font-family: var(--hand);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    text-wrap: balance;
+}
+.verse cite {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.9rem;
+    font-style: normal;
+}
+.more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px 22px;
+    color: var(--ink-color);
+    font-size: 1rem;
+    text-decoration: none;
+}
+.more:hover {
+    text-decoration: underline;
+}
+.more svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.btn a:focus-visible,
+.more:focus-visible {
+    outline: 3px solid var(--ink-color);
+    outline-offset: 3px;
+}
+
+/* Photo notes: a quote with her picture below it */
+.notes {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 56px 20px 96px;
+}
+.notes h2 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+    margin-bottom: 56px;
+}
+.note {
+    max-width: 620px;
+}
+.note + .note {
+    margin-top: 72px;
+}
+.note:nth-of-type(even) {
+    margin-left: auto;
+}
+.note figcaption {
+    color: var(--ink-color);
+    font-family: var(--hand);
+    font-size: clamp(1.4rem, 1.1rem + 1.4vw, 1.9rem);
+    line-height: 1.35;
+    text-wrap: balance;
+    margin-bottom: 18px;
+}
+.note img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(var(--primary-color-rgb), 0.18);
+}
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
 }

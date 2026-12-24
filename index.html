@@ -6,14 +6,21 @@
     <title>Will You Be Mine? 💖</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
-   <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Delius&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <main class="proposal">
     <div class="container">
         <div id="proposal-1" class="proposal-screen">
             <div id="Sowrov1" class="sticker"></div>
             <h1>Hey <span id="JSOrganization-placeholder"></span>! 💖</h1>
             <p>I love you more than anything. Will you be mine forever?</p>
+            <blockquote class="verse">
+                You must allow me to tell you how ardently I admire and love you.
+            </blockquote>
             <div class="btn">
                 <a href="#" onclick="showProposal('proposal-yes')">💖 Yes</a>
                 <a href="#" onclick="showProposal('proposal-2')">💔 No</a>
@@ -24,6 +31,10 @@
             <div id="Sowrov2" class="sticker"></div>
             <h1>Are you sure? 🥺</h1>
             <p>You mean everything to me. Please say yes!</p>
+            <blockquote class="verse">
+                Doubt thou the stars are fire,<br>Doubt that the sun doth move,<br>Doubt truth to be a liar,<br>But never doubt I love.
+                <cite>William Shakespeare, Hamlet</cite>
+            </blockquote>
             <div class="btn">
                 <a href="#" onclick="showProposal('proposal-yes')">🥰 Yes</a>
                 <a href="#" onclick="showProposal('proposal-3')">😢 No</a>
@@ -34,6 +45,10 @@
             <div id="Sowrov3" class="sticker"></div>
             <h1>My heart is breaking... 💔</h1>
             <p>I can't imagine my life without you. Please give us a chance!</p>
+            <blockquote class="verse">
+                You pierce my soul. I am half agony, half hope.
+                <cite>Jane Austen, Persuasion</cite>
+            </blockquote>
             <div class="btn">
                 <a href="#" onclick="showProposal('proposal-yes')">😍 Yes</a>
                 <a href="#" onclick="showProposal('proposal-4')">😭 No</a>
@@ -44,6 +59,10 @@
             <div id="Sowrov4" class="sticker"></div>
             <h1>Don't leave me... 😭</h1>
             <p>You're my everything. Please say yes and make me the happiest person!</p>
+            <blockquote class="verse">
+                Come live with me and be my love,<br>And we will all the pleasures prove.
+                <cite>Christopher Marlowe</cite>
+            </blockquote>
             <div class="btn">
                 <a href="#" onclick="showProposal('proposal-yes')">❤️ Yes</a>
                 <a href="#" id="move-random">💔 No</a>
@@ -54,8 +73,46 @@
             <div id="Sowrov5" class="sticker"></div>
             <h1>You said YES! 🥰</h1>
             <p>I love you, <span id="JSOrganization-placeholder-5"></span>. Let's make forever amazing! 💞</p>
+            <blockquote class="verse">
+                And I will luve thee still, my dear,<br>Till a’ the seas gang dry.
+                <cite>Robert Burns, A Red, Red Rose</cite>
+            </blockquote>
         </div>
     </div>
+
+    <a class="more" href="#little-things">There’s more for you below
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12.5l7 7 7-7"/></svg>
+    </a>
+    </main>
+
+    <section id="little-things" class="notes">
+        <h2>Little things I love about you</h2>
+
+        <figure class="note">
+            <figcaption>You half smile, and I forget what I was about to say.</figcaption>
+            <img src="images/smile.jpg" width="960" height="540" loading="lazy" alt="Her half smile, hair falling over one side of her face">
+        </figure>
+
+        <figure class="note">
+            <figcaption>Even the little kitten wanted to be in the picture with you. I understand it completely.</figcaption>
+            <img src="images/kitten.jpg" width="1280" height="720" loading="lazy" alt="Her in a pale pink top, with a pixel kitten and a pink bow in her hair">
+        </figure>
+
+        <figure class="note">
+            <figcaption>Nobody needed to add the bows. You were already the gift.</figcaption>
+            <img src="images/bows.jpg" width="960" height="540" loading="lazy" alt="Her smiling in a magenta embroidered dress, with two pink pixel bows">
+        </figure>
+
+        <figure class="note">
+            <figcaption>You looked at the camera for one second. I have been looking back ever since.</figcaption>
+            <img src="images/gaze.jpg" width="1280" height="720" loading="lazy" alt="Her looking into the camera, with a pink flower in her hair">
+        </figure>
+
+        <figure class="note">
+            <figcaption>Flowers on your dress, a lily in your hair, and I still only see you.</figcaption>
+            <img src="images/lily.jpg" width="960" height="540" loading="lazy" alt="Her in a teal dress with embroidered flowers, with a pink lily in her hair">
+        </figure>
+    </section>
 
     <script src="script.js"></script>
 </body>
